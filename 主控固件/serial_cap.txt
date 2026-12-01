@@ -1,0 +1,56 @@
+B10 L0 d=0mm a=0d b=0 | K0 r=255 age=0 | k145/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c5000 v5000 p10 | e=0/0 | P1 i3 b-21 r0 v46 | dm=0 t1 | SY-89/-89 | S1120/1120 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV469 dt=10
+B10 L0 d=0mm a=0d b=0 | K0 r=255 age=0 | k173/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c6000 v6000 p20 | e=0/0 | P1 i3 b-20 r0 v52 | dm=0 t1 | SY0/-40 | S1120/1120 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV567 dt=10
+YRAW t=6000 rx_total=0
+B10 L0 d=0mm a=0d b=0 | K1 r=2 age=200 | k202/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c6994 v6994 p0 | e=0/0 | P1 i3 b112 r0 v79 | dm=0 t1 | SY89/89 | S1060/1060 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV664 dt=10
+B10 L0 d=0mm a=0d b=0 | K1 r=1 age=510 | k230/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c8000 v8000 p0 | e=0/0 | P1 i3 b182 r0 v71 | dm=0 t1 | SY149/149 | S1060/1060 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV762 dt=10
+B10 L0 d=0mm a=0d b=0 | K1 r=1 age=1510 | k257/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c9000 v9000 p40 | e=0/0 | P1 i3 b221 r0 v72 | dm=0 t1 | SY209/209 | S1060/1060 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV860 dt=10
+
+F407 ICAN launcher boot
+pinmap: TIM3 tracks, TIM8 launcher, TIM10 feed, TIM11 pusher
+CFG pending=21
+  pending ROBOT_LIDAR_HEIGHT_M
+  pending ROBOT_LIDAR_FORWARD_M
+  pending ROBOT_LIDAR_LATERAL_M
+  pending ROBOT_LIDAR_FORWARD_OFFSET_DEG
+  pending ROBOT_LAUNCH_DUTY_MIN_PERMILLE
+  pending ROBOT_LAUNCH_DUTY_MAX_PERMILLE
+  pending ROBOT_H_TORSO_M
+  pending ROBOT_CAM_HFOV_DEG
+  pending ROBOT_CAM_VFOV_DEG
+  pending ROBOT_CAM_YAW_OFFSET_DEG
+  pending ROBOT_ENC_COUNTS_PER_M
+  pending ROBOT_SERVO_GIMBAL_PITCH_MID_US
+  pending ROBOT_SERVO_LIDAR_TILT_MID_US
+  pending ROBOT_YAW_MIN_DEG
+  pending ROBOT_YAW_MAX_DEG
+  pending ROBOT_YAW_OK_WINDOW_DEG
+  pending ROBOT_SERVO_GIMBAL_PITCH_MIN_DEG
+  pending ROBOT_SERVO_GIMBAL_PITCH_MAX_DEG
+  pending ROBOT_SERVO_LIDAR_TILT_MIN_DEG
+  pending ROBOT_SERVO_LIDAR_TILT_MAX_DEG
+  pending ROBOT_AIM_PITCH_DEFAULT_DEG
+B10 L0 d=0mm a=0d b=0 | K0 r=255 age=0 | k29/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c997 v997 p0 | e=0/0 | P1 i3 b87 r0 v66 | dm=0 t1 | SY149/149 | S1060/1060 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV78 dt=10
+B10 L0 d=0mm a=0d b=0 | K1 r=2 age=210 | k57/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c2000 v2000 p10 | e=0/0 | P1 i3 b70 r0 v32 | dm=0 t1 | SY89/89 | S1200/1200 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV176 dt=10
+B10 L0 d=0mm a=0d b=0 | K1 r=2 age=1210 | k85/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c3000 v3000 p10 | e=0/0 | P1 i3 b57 r0 v36 | dm=0 t1 | SY89/89 | S1200/1200 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV274 dt=10
+YRAW t=3000 rx_total=0
+B10 L0 d=0mm a=0d b=0 | K1 r=2 age=2204 | k113/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c3994 v3994 p0 | e=0/0 | P1 i3 b42 r0 v54 | dm=0 t1 | SY89/89 | S1100/1100 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV371 dt=10
+B10 L0 d=0mm a=0d b=0 | K1 r=1 age=440 | k142/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c5000 v5000 p0 | e=0/0 | P1 i3 b186 r0 v82 | dm=0 t1 | SY149/149 | S1020/1020 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV469 dt=10
+B10 L0 d=0mm a=0d b=0 | K1 r=1 age=710 | k170/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c6000 v6000 p20 | e=0/0 | P1 i3 b75 r0 v54 | dm=0 t1 | SY89/89 | S1100/1100 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV567 dt=10
+YRAW t=6000 rx_total=0
+B10 L0 d=0mm a=0d b=0 | K1 r=1 age=120 | k198/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c6994 v6994 p20 | e=0/0 | P1 i3 b99 r0 v49 | dm=0 t1 | SY149/149 | S1120/1120 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV664 dt=10
+B10 L0 d=0mm a=0d b=0 | K1 r=2 age=610 | k227/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c8000 v8000 p30 | e=0/0 | P1 i3 b108 r0 v58 | dm=0 t1 | SY89/89 | S1100/1100 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV762 dt=10
+B10 L0 d=0mm a=0d b=0 | K1 r=1 age=100 | k255/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 | c9000 v9000 p40 | e=0/0 | P1 i3 b145 r0 v72 | dm=0 t1 | SY149/149 | S1060/1060 | R0/0/0
+B11 sc=0 rc=0 nz=0 in=0 f=0 dmin=0 dmax=0 n0=0 n9=0 | snz=0 sin=0 smin=0 t=0 | T164/164/1261 | SV860 dt=10

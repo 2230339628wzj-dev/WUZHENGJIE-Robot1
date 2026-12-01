@@ -1,0 +1,34 @@
+# ---- 构建产物 ----
+主控固件/MDK-ARM/F407_Main/
+主控固件/LaunchSelfTest/Objects/
+**/Objects/
+ESP32_BLE_Bridge/build/
+ESP32_Voice_Remote/build/
+*.o
+*.d
+*.crf
+*.axf
+*.hex
+*.map
+*.lst
+*.dep
+*.lnp
+*.htm
+*.uvguix.*
+ESP32_BLE_Bridge/backup_old_app.bin
+
+# ---- 备份 / 缓存 / 临时 ----
+*.bak-*
+__pycache__/
+*.pyc
+*.log
+*.exe
+nul
+.vscode/
+.idea/
+
+# ---- 交付物（海报 / PPT / PDF / 素材，另行归档）----
+交付物/
+
+# ---- 调试抓包文本（可再生成）----
+主控固件/cap_*.txt

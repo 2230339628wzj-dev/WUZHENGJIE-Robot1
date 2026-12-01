@@ -1,0 +1,112 @@
+[STAT] conns=1 loopback=0 ble_rx=77 uart_tx=34895
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=77 uart_tx=35070
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=77 uart_tx=35245
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=77 uart_tx=35420
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=77 uart_tx=35595
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=77 uart_tx=35770
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=77 uart_tx=35945
+  handle=1 src=255
+[BLE] RX 4 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[STAT] conns=1 loopback=0 ble_rx=285 uart_tx=36328
+  handle=1 src=255
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 16 bytes
+[BLE] RX 13 bytes
+[BLE] RX 16 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[STAT] conns=1 loopback=0 ble_rx=633 uart_tx=36851
+  handle=1 src=255
+[BLE] RX 15 bytes
+[BLE] RX 15 bytes
+[BLE] RX 13 bytes
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=37069
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=37244
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=37419
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=37594
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=37769
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=37944
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=38119
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=38294
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=38469
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=38644
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=38819
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=38994
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=39169
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=39344
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=39519
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=39694
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=39869
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=40044
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=40219
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=40394
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=40569
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=40744
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=40919
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=41094
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=41269
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=41444
+  handle=1 src=255
+[STAT] conns=1 loopback=0 ble_rx=676 uart_tx=41619
+  handle=1 src=255

@@ -1,0 +1,630 @@
+B12 C0 n1 i79 b-205 st2439 ok0 r392 qa205 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3016/1486 tgt=0/0
+B10 L1 d=1294mm a=-276d b=17 | K1 r=6 age=19553 | k24647/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v423833 p0 | e=0/0 | P1 i79 b-205 r0 v42 | dm=0 t1 | SY-400/-400 | S1134/1134 | R115768/0/14062425
+B12 C0 n1 i79 b-205 st2460 ok0 r392 qa206 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3016/1486 tgt=0/0
+B10 L1 d=2212mm a=-143d b=11 | K1 r=6 age=20553 | k24676/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v424833 p0 | e=0/0 | P1 i79 b-205 r0 v42 | dm=0 t1 | SY-400/-400 | S1131/1131 | R115878/0/14075755
+B12 C0 n1 i79 b-205 st2482 ok0 r392 qa205 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3018/1488 tgt=0/0
+B10 L1 d=1487mm a=-266d b=14 | K1 r=6 age=21553 | k24704/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v425833 p20 | e=0/0 | P1 i79 b-205 r0 v42 | dm=0 t1 | SY-400/-400 | S1134/1134 | R115988/0/14089149
+B11 sc=6447 rc=3 nz=301 in=138 f=0 dmin=80 dmax=12715 n0=108 n9=55 | snz=86 sin=44 smin=856 t=6 | T-28/-28/1475 | SV103116 dt=10
+B13 W -40:9/1162 -30:11/1070 -20:10/1063 -10:7/1018 +0:3/1196 +10:0/0 +20:0/0 +30:0/0 +40:0/0
+B12 C0 n1 i79 b-207 st2503 ok0 r392 qa205 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3018/1488 tgt=0/0
+B10 L1 d=1693mm a=-239d b=11 | K1 r=6 age=22556 | k24734/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v426836 p0 | e=0/0 | P1 i79 b-205 r0 v41 | dm=0 t1 | SY-400/-400 | S1137/1137 | R116097/0/14102536
+B12 C0 n1 i79 b-207 st2524 ok0 r392 qa207 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3018/1488 tgt=0/0
+B10 L1 d=1487mm a=-221d b=33 | K1 r=6 age=23553 | k24762/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v427833 p10 | e=0/0 | P1 i79 b-206 r0 v42 | dm=0 t1 | SY-400/-400 | S1130/1130 | R116207/0/14115801
+B12 C0 n1 i79 b-207 st2545 ok0 r392 qa207 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3018/1490 tgt=0/0
+B10 L1 d=1734mm a=-206d b=9 | K1 r=6 age=24553 | k24790/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v428833 p30 | e=0/0 | P1 i79 b-205 r0 v43 | dm=0 t1 | SY-400/-400 | S1123/1123 | R116316/0/14129188
+B12 C0 n1 i79 b-206 st2567 ok0 r392 qa207 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3018/1490 tgt=0/0
+B10 L1 d=1463mm a=-283d b=6 | K1 r=6 age=25553 | k24820/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v429833 p0 | e=0/0 | P1 i79 b-198 r0 v52 | dm=0 t1 | SY-379/-379 | S1072/1072 | R116426/0/14142504
+B11 sc=6471 rc=2 nz=301 in=139 f=0 dmin=84 dmax=12720 n0=110 n9=52 | snz=86 sin=46 smin=833 t=32 | T-28/-28/1475 | SV103507 dt=10
+B13 W -40:10/1143 -30:11/1092 -20:11/995 -10:11/1015 +0:5/1133 +10:0/0 +20:0/0 +30:0/0 +40:0/0
+B12 C0 n1 i79 b-227 st2 ok0 r392 qa229 qb1 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3018/1490 tgt=0/0
+B10 L1 d=1807mm a=-194d b=12 | K1 r=6 age=26556 | k24848/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v430836 p20 | e=0/0 | P1 i79 b-229 r398 v50 | dm=0 t1 | SY-433/-433 | S1082/1082 | R116536/0/14155884
+B12 C0 n1 i79 b-215 st24 ok0 r398 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3018/1492 tgt=0/0
+B10 L1 d=1044mm a=-286d b=7 | K1 r=6 age=27552 | k24877/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v431832 p40 | e=0/0 | P1 i79 b-214 r392 v45 | dm=0 t1 | SY-397/-397 | S1112/1112 | R116645/0/14169209
+B12 C0 n1 i79 b-215 st45 ok0 r392 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3022/1496 tgt=0/0
+B10 L1 d=1000mm a=-349d b=6 | K1 r=6 age=28552 | k24906/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v432832 p20 | e=0/0 | P1 i79 b-215 r0 v43 | dm=0 t1 | SY-397/-397 | S1122/1122 | R116755/0/14182526
+B12 C0 n1 i79 b-221 st11 ok0 r392 qa224 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3022/1496 tgt=0/0
+B10 L1 d=1434mm a=-299d b=9 | K1 r=6 age=29552 | k24935/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v433832 p30 | e=0/0 | P1 i79 b-211 r392 v46 | dm=0 t1 | SY-403/-403 | S1105/1105 | R116866/0/14195883
+B11 sc=6496 rc=3 nz=293 in=137 f=0 dmin=81 dmax=12719 n0=97 n9=59 | snz=79 sin=37 smin=868 t=0 | T-28/-28/1475 | SV103898 dt=10
+B13 W -40:6/1051 -30:7/1082 -20:9/1064 -10:6/1040 +0:3/1252 +10:0/0 +20:0/0 +30:0/0 +40:0/0
+B12 C0 n1 i79 b-215 st32 ok0 r392 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3024/1498 tgt=0/0
+B10 L1 d=1762mm a=-182d b=12 | K1 r=6 age=30556 | k24964/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v434836 p10 | e=0/0 | P1 i79 b-215 r0 v45 | dm=0 t1 | SY-403/-403 | S1113/1113 | R116976/0/14209288
+B12 C0 n1 i79 b-215 st54 ok0 r392 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3026/1500 tgt=0/0
+B10 L1 d=1724mm a=-225d b=15 | K1 r=6 age=31552 | k24993/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v435832 p30 | e=0/0 | P1 i79 b-215 r0 v46 | dm=0 t1 | SY-403/-403 | S1108/1108 | R117085/0/14222607
+B12 C0 n1 i79 b-218 st75 ok0 r392 qa216 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3026/1502 tgt=0/0
+B10 L1 d=1661mm a=-215d b=9 | K1 r=6 age=32552 | k25022/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v436832 p0 | e=0/0 | P1 i79 b-215 r394 v40 | dm=0 t1 | SY-403/-403 | S1147/1147 | R117195/0/14235919
+B12 C0 n1 i79 b-215 st96 ok0 r394 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3026/1502 tgt=0/0
+B10 L1 d=1480mm a=-205d b=27 | K1 r=6 age=33552 | k25051/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v437832 p20 | e=0/0 | P1 i79 b-215 r0 v46 | dm=0 t1 | SY-403/-403 | S1106/1106 | R117305/0/14249319
+B11 sc=6520 rc=1 nz=306 in=139 f=0 dmin=80 dmax=12714 n0=113 n9=54 | snz=85 sin=42 smin=836 t=30 | T-28/-28/1475 | SV104289 dt=10
+B13 W -40:6/1155 -30:11/1084 -20:11/1013 -10:9/1013 +0:3/1157 +10:0/0 +20:0/0 +30:0/0 +40:0/0
+B12 C0 n1 i79 b-215 st118 ok0 r394 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3026/1502 tgt=0/0
+B10 L1 d=1761mm a=-218d b=12 | K1 r=6 age=34556 | k25079/0 T1 ta=50 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v438836 p50 | e=0/0 | P1 i79 b-215 r396 v47 | dm=0 t1 | SY-403/-403 | S1102/1102 | R117415/0/14262707
+B12 C0 n1 i79 b-215 st139 ok0 r396 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3026/1504 tgt=0/0
+B10 L1 d=1975mm a=-159d b=23 | K1 r=6 age=35553 | k25109/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v439833 p0 | e=0/0 | P1 i79 b-215 r0 v51 | dm=0 t1 | SY-403/-403 | S1077/1077 | R117524/0/14275993
+B12 C0 n1 i79 b-215 st161 ok0 r391 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3026/1504 tgt=0/0
+B10 L1 d=1766mm a=-212d b=9 | K1 r=6 age=36553 | k25137/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v440833 p20 | e=0/0 | P1 i79 b-215 r398 v47 | dm=0 t1 | SY-403/-403 | S1100/1100 | R117634/0/14289341
+B12 C0 n1 i79 b-215 st182 ok0 r398 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3030/1508 tgt=0/0
+B10 L1 d=1795mm a=-164d b=13 | K1 r=6 age=37553 | k25166/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v441833 p40 | e=0/0 | P1 i79 b-215 r392 v47 | dm=0 t1 | SY-403/-403 | S1102/1102 | R117743/0/14302730
+B11 sc=6544 rc=2 nz=306 in=145 f=0 dmin=84 dmax=12708 n0=112 n9=49 | snz=86 sin=46 smin=815 t=9 | T-28/-28/1475 | SV104680 dt=10
+B13 W -40:9/824 -30:10/1051 -20:11/1019 -10:11/1008 +0:7/1021 +10:0/0 +20:0/0 +30:0/0 +40:0/0
+B12 C0 n1 i79 b-215 st203 ok0 r392 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3030/1508 tgt=0/0
+B10 L1 d=1054mm a=-299d b=8 | K1 r=6 age=38556 | k25195/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v442836 p10 | e=0/0 | P1 i79 b-215 r0 v47 | dm=0 t1 | SY-403/-403 | S1100/1100 | R117853/0/14316113
+B12 C0 n1 i79 b-216 st224 ok0 r392 qa217 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3030/1508 tgt=0/0
+B10 L1 d=1246mm a=-287d b=10 | K1 r=6 age=39553 | k25224/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v443833 p30 | e=0/0 | P1 i79 b-214 r390 v47 | dm=0 t1 | SY-403/-403 | S1100/1100 | R117964/0/14329396
+B12 C0 n1 i79 b-216 st246 ok0 r390 qa216 qb2 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3030/1508 tgt=0/0
+B10 L1 d=1728mm a=-211d b=9 | K1 r=6 age=40553 | k25253/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v444833 p0 | e=0/0 | P1 i79 b-213 r0 v48 | dm=0 t1 | SY-406/-406 | S1093/1093 | R118074/0/14342773
+B12 C0 n1 i79 b-215 st267 ok0 r390 qa215 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3030/1510 tgt=0/0
+B10 L1 d=1542mm a=-139d b=15 | K1 r=6 age=41553 | k25282/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v445833 p20 | e=0/0 | P1 i79 b-215 r0 v50 | dm=0 t1 | SY-406/-406 | S1083/1083 | R118183/0/14356117
+B11 sc=6569 rc=2 nz=303 in=139 f=0 dmin=82 dmax=12705 n0=110 n9=54 | snz=84 sin=42 smin=863 t=0 | T-28/-28/1475 | SV105071 dt=10
+B13 W -40:8/1151 -30:8/1076 -20:10/1033 -10:7/1032 +0:2/1209 +10:0/0 +20:0/0 +30:0/0 +40:0/0
+B12 C0 n1 i79 b-206 st289 ok0 r390 qa207 qb0 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3030/1510 tgt=0/0
+B10 L1 d=1754mm a=-177d b=11 | K1 r=6 age=42556 | k25311/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v446836 p0 | e=0/0 | P1 i79 b-203 r0 v53 | dm=0 t1 | SY-389/-389 | S1068/1068 | R118293/0/14369508
+B12 C0 n1 i79 b-189 st311 ok1 r65 qa195 qb10 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3030/1510 tgt=0/0
+B10 L1 d=1233mm a=211d b=9 | K1 r=6 age=160 | k25340/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v447833 p10 | e=0/0 | P1 i79 b-163 r61 v95 | dm=0 t1 | SY-335/-335 | S1000/1000 | R118403/0/14382801
+B12 C0 n1 i79 b-193 st333 ok2 r63 qa177 qb6 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1514 tgt=0/0
+B10 L1 d=742mm a=224d b=8 | K1 r=6 age=40 | k25368/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v448832 p30 | e=0/0 | P1 i79 b-192 r63 v59 | dm=0 t1 | SY-379/-379 | S1044/1044 | R118512/0/14396156
+B12 C0 n1 i79 b-212 st356 ok2 r71 qa212 qb10 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1514 tgt=0/0
+B10 L1 d=1167mm a=244d b=13 | K1 r=6 age=653 | k25398/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v449833 p0 | e=0/0 | P1 i79 b-220 r65 v84 | dm=0 t1 | SY-403/-403 | S1003/1003 | R118622/0/14409490
+B11 sc=6593 rc=3 nz=305 in=147 f=0 dmin=80 dmax=12723 n0=104 n9=54 | snz=84 sin=56 smin=603 t=12 | T-28/-28/1475 | SV105462 dt=10
+B13 W -40:9/1114 -30:9/1094 -20:10/992 -10:11/1015 +0:4/1129 +10:0/0 +20:1/603 +30:8/629 +40:6/712
+B12 C0 n1 i79 b-208 st377 ok2 r62 qa208 qb11 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1514 tgt=0/0
+B10 L1 d=716mm a=308d b=16 | K1 r=6 age=345 | k25426/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v450833 p10 | e=0/0 | P1 i79 b-206 r67 v88 | dm=0 t1 | SY-386/-386 | S1000/1000 | R118732/0/14422853
+B12 C0 n1 i79 b-207 st398 ok2 r65 qa207 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1518 tgt=0/0
+B10 L1 d=693mm a=247d b=18 | K1 r=6 age=1345 | k25454/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v451833 p30 | e=0/0 | P1 i79 b-207 r62 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R118841/0/14436216
+B12 C0 n1 i79 b-203 st420 ok2 r64 qa205 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1518 tgt=0/0
+B10 L1 d=670mm a=264d b=26 | K1 r=6 age=2345 | k25484/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v452833 p0 | e=0/0 | P1 i79 b-204 r63 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R118951/0/14449536
+B12 C0 n1 i79 b-204 st441 ok2 r71 qa205 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1518 tgt=0/0
+B10 L1 d=672mm a=225d b=17 | K1 r=6 age=3345 | k25512/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v453833 p0 | e=0/0 | P1 i79 b-202 r62 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R119062/0/14462892
+B11 sc=6618 rc=3 nz=287 in=152 f=0 dmin=82 dmax=12715 n0=78 n9=57 | snz=76 sin=54 smin=608 t=17 | T-28/-28/1475 | SV105852 dt=10
+B13 W -40:6/1146 -30:6/1088 -20:9/1061 -10:6/1038 +0:3/1246 +10:0/0 +20:5/614 +30:11/643 +40:4/753
+B12 C0 n1 i79 b-207 st462 ok2 r64 qa207 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1518 tgt=0/0
+B10 L1 d=661mm a=225d b=22 | K1 r=6 age=4345 | k25541/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v454833 p0 | e=0/0 | P1 i79 b-207 r64 v85 | dm=0 t1 | SY-386/-386 | S1002/1002 | R119172/0/14476255
+B12 C0 n1 i79 b-208 st484 ok2 r74 qa208 qb18 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1522 tgt=0/0
+B10 L1 d=689mm a=246d b=19 | K1 r=6 age=5345 | k25569/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v455833 p20 | e=0/0 | P1 i79 b-211 r62 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R119282/0/14489637
+B12 C0 n1 i79 b-202 st505 ok2 r64 qa202 qb18 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1522 tgt=0/0
+B10 L1 d=660mm a=231d b=17 | K1 r=6 age=6345 | k25598/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v456833 p30 | e=0/0 | P1 i79 b-201 r63 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R119391/0/14502957
+B12 C0 n1 i79 b-201 st526 ok2 r64 qa200 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3032/1522 tgt=0/0
+B10 L1 d=687mm a=239d b=19 | K1 r=6 age=7345 | k25627/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v457833 p0 | e=0/0 | P1 i79 b-202 r63 v85 | dm=0 t1 | SY-386/-386 | S1002/1002 | R119501/0/14516289
+B11 sc=6642 rc=4 nz=288 in=146 f=0 dmin=85 dmax=12715 n0=99 n9=43 | snz=81 sin=56 smin=605 t=16 | T-28/-28/1475 | SV106242 dt=10
+B13 W -40:5/1144 -30:10/1091 -20:10/1011 -10:10/1168 +0:4/1159 +10:1/623 +20:5/613 +30:11/647 +40:2/721
+B12 C0 n1 i79 b-206 st547 ok2 r63 qa205 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3076/1538 tgt=0/0
+B10 L1 d=673mm a=247d b=24 | K1 r=6 age=8345 | k25656/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c0 v0 p10 | e=0/0 | P1 i79 b-199 r64 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R119611/0/14529677
+B12 C0 n1 i79 b-196 st568 ok2 r66 qa195 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3100/1542 tgt=0/0
+B10 L1 d=695mm a=231d b=24 | K1 r=6 age=9345 | k25684/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c70 v70 p30 | e=0/0 | P1 i79 b-195 r62 v84 | dm=0 t1 | SY-368/-368 | S1003/1003 | R119720/0/14543010
+B12 C0 n1 i79 b-197 st590 ok2 r63 qa196 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3100/1542 tgt=0/0
+B10 L1 d=663mm a=228d b=25 | K1 r=6 age=10345 | k25713/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v1070 p0 | e=0/0 | P1 i79 b-197 r64 v83 | dm=0 t1 | SY-368/-368 | S1004/1004 | R119830/0/14556328
+B12 C0 n1 i79 b-197 st611 ok2 r68 qa197 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3102/1546 tgt=0/0
+B10 L1 d=700mm a=220d b=30 | K1 r=6 age=11345 | k25742/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v2070 p10 | e=0/0 | P1 i79 b-197 r63 v84 | dm=0 t1 | SY-368/-368 | S1003/1003 | R119940/0/14569705
+B11 sc=6666 rc=3 nz=303 in=154 f=0 dmin=83 dmax=12716 n0=106 n9=43 | snz=85 sin=61 smin=601 t=17 | T-28/-28/1475 | SV106632 dt=10
+B13 W -40:9/830 -30:10/1068 -20:11/1026 -10:11/1021 +0:6/1021 +10:0/0 +20:6/615 +30:11/645 +40:2/699
+B12 C0 n1 i79 b-198 st632 ok2 r64 qa198 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3130/1550 tgt=0/0
+B10 L1 d=670mm a=251d b=26 | K1 r=6 age=12345 | k25770/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c10 v10 p20 | e=0/0 | P1 i79 b-199 r64 v83 | dm=0 t1 | SY-368/-368 | S1004/1004 | R120049/0/14583073
+B12 C0 n1 i79 b-197 st654 ok2 r65 qa198 qb24 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3190/1558 tgt=0/0
+B10 L1 d=687mm a=234d b=23 | K1 r=6 age=13345 | k25799/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c110 v110 p30 | e=0/0 | P1 i79 b-197 r63 v84 | dm=0 t1 | SY-368/-368 | S1003/1003 | R120160/0/14596425
+B12 C0 n1 i79 b-197 st675 ok2 r64 qa197 qb24 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3256/1564 tgt=0/0
+B10 L1 d=677mm a=233d b=23 | K1 r=6 age=14345 | k25828/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v273 p0 | e=0/0 | P1 i79 b-197 r64 v83 | dm=0 t1 | SY-368/-368 | S1003/1003 | R120270/0/14609737
+B12 C0 n1 i79 b-197 st696 ok2 r65 qa197 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3256/1564 tgt=0/0
+B10 L1 d=692mm a=228d b=25 | K1 r=6 age=15345 | k25857/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v1273 p20 | e=0/0 | P1 i79 b-197 r63 v83 | dm=0 t1 | SY-368/-368 | S1004/1004 | R120380/0/14623131
+B11 sc=6691 rc=4 nz=288 in=162 f=0 dmin=80 dmax=12731 n0=81 n9=45 | snz=83 sin=66 smin=604 t=17 | T-28/-28/1475 | SV107022 dt=10
+B13 W -40:8/1162 -30:10/1071 -20:10/1033 -10:7/1020 +0:3/1180 +10:1/614 +20:4/615 +30:11/642 +40:9/626
+B12 C0 n1 i79 b-207 st718 ok2 r63 qa206 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3256/1564 tgt=0/0
+B10 L1 d=675mm a=233d b=22 | K1 r=6 age=16345 | k25885/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v2273 p40 | e=0/0 | P1 i79 b-204 r64 v83 | dm=0 t1 | SY-386/-386 | S1004/1004 | R120489/0/14636463
+B12 C0 n1 i79 b-212 st739 ok2 r72 qa212 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3258/1568 tgt=0/0
+B10 L1 d=697mm a=244d b=18 | K1 r=6 age=17345 | k25915/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v3273 p0 | e=0/2 | P1 i79 b-212 r63 v85 | dm=0 t1 | SY-386/-386 | S1002/1002 | R120599/0/14649784
+B12 C0 n1 i79 b-212 st760 ok2 r63 qa212 qb18 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3258/1570 tgt=0/0
+B10 L1 d=673mm a=261d b=23 | K1 r=6 age=18345 | k25943/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v4273 p20 | e=0/0 | P1 i79 b-210 r65 v79 | dm=0 t1 | SY-386/-386 | S1006/1006 | R120709/0/14663159
+B12 C0 n1 i79 b-212 st782 ok2 r64 qa212 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3260/1574 tgt=0/0
+B10 L1 d=680mm a=234d b=16 | K1 r=6 age=19345 | k25972/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v5273 p20 | e=0/0 | P1 i79 b-214 r63 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R120818/0/14676524
+B11 sc=6715 rc=3 nz=296 in=155 f=0 dmin=85 dmax=12714 n0=88 n9=53 | snz=84 sin=60 smin=615 t=14 | T-28/-28/1475 | SV107412 dt=10
+B13 W -40:10/1173 -30:10/1086 -20:10/991 -10:11/1011 +0:4/1101 +10:1/716 +20:1/615 +30:11/638 +40:4/738
+B12 C0 n1 i79 b-220 st803 ok2 r64 qa219 qb18 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3260/1574 tgt=0/0
+B10 L1 d=676mm a=272d b=24 | K1 r=6 age=20345 | k26000/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v6273 p30 | e=0/0 | P1 i79 b-218 r63 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R120928/0/14689837
+B12 C0 n1 i79 b-219 st823 ok2 r68 qa217 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3262/1574 tgt=0/0
+B10 L1 d=673mm a=202d b=7 | K1 r=6 age=21345 | k26028/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v7273 p10 | e=0/0 | P1 i79 b-217 r63 v80 | dm=0 t1 | SY-403/-403 | S1005/1005 | R121038/0/14703211
+B12 C0 n1 i79 b-210 st844 ok2 r64 qa211 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3262/1574 tgt=0/0
+B10 L1 d=653mm a=234d b=11 | K1 r=6 age=22345 | k26056/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v8273 p30 | e=0/0 | P1 i79 b-210 r63 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R121147/0/14716560
+B12 C0 n1 i79 b-213 st865 ok2 r71 qa214 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3262/1574 tgt=0/0
+B10 L1 d=664mm a=233d b=12 | K1 r=6 age=23345 | k26086/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v9273 p0 | e=0/0 | P1 i79 b-215 r64 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R121258/0/14729916
+B11 sc=6740 rc=3 nz=293 in=149 f=0 dmin=81 dmax=12714 n0=93 n9=51 | snz=75 sin=53 smin=604 t=12 | T-28/-28/1475 | SV107802 dt=10
+B13 W -40:5/1063 -30:6/1089 -20:10/1079 -10:6/1036 +0:3/1254 +10:2/691 +20:2/633 +30:11/645 +40:4/661
+B12 C0 n1 i79 b-211 st886 ok2 r65 qa211 qb18 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3262/1574 tgt=0/0
+B10 L1 d=673mm a=243d b=22 | K1 r=6 age=24345 | k26114/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v10273 p20 | e=0/0 | P1 i79 b-205 r63 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R121368/0/14743237
+B12 C0 n1 i79 b-211 st908 ok2 r63 qa211 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3262/1576 tgt=0/0
+B10 L1 d=792mm a=79d b=32 | K1 r=6 age=25345 | k26143/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v11273 p0 | e=0/0 | P1 i79 b-214 r61 v75 | dm=0 t1 | SY-386/-386 | S1008/1008 | R121478/0/14756619
+B12 C0 n1 i79 b-208 st930 ok2 r63 qa208 qb9 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1576 tgt=0/0
+B10 L1 d=723mm a=119d b=23 | K1 r=6 age=382 | k26172/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v12272 p0 | e=0/0 | P1 i79 b-213 r66 v74 | dm=0 t1 | SY-386/-386 | S1009/1009 | R121587/0/14769949
+B12 C0 n1 i79 b-208 st951 ok2 r67 qa210 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1576 tgt=0/0
+B10 L1 d=672mm a=192d b=8 | K1 r=6 age=1383 | k26200/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v13273 p20 | e=0/0 | P1 i79 b-210 r61 v75 | dm=0 t1 | SY-386/-386 | S1009/1009 | R121697/0/14783294
+B11 sc=6764 rc=5 nz=308 in=153 f=0 dmin=85 dmax=12717 n0=103 n9=52 | snz=86 sin=57 smin=622 t=6 | T-28/-28/1475 | SV108192 dt=10
+B13 W -40:10/1194 -30:10/1097 -20:11/1011 -10:10/1146 +0:4/1240 +10:6/710 +20:0/0 +30:3/693 +40:5/733
+B12 C0 n1 i79 b-214 st973 ok2 r70 qa217 qb10 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1578 tgt=0/0
+B10 L1 d=660mm a=215d b=23 | K1 r=6 age=2383 | k26229/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v14273 p40 | e=0/0 | P1 i79 b-213 r64 v76 | dm=0 t1 | SY-403/-403 | S1008/1008 | R121807/0/14796647
+B12 C0 n1 i79 b-216 st994 ok2 r68 qa214 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1578 tgt=0/0
+B10 L1 d=661mm a=250d b=13 | K1 r=6 age=3383 | k26258/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v15273 p0 | e=0/0 | P1 i79 b-214 r61 v76 | dm=0 t1 | SY-403/-403 | S1008/1008 | R121916/0/14810024
+B12 C0 n1 i79 b-210 st1015 ok2 r61 qa210 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1578 tgt=0/0
+B10 L1 d=739mm a=65d b=23 | K1 r=6 age=4383 | k26287/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v16273 p20 | e=0/0 | P1 i79 b-211 r64 v77 | dm=0 t1 | SY-403/-403 | S1007/1007 | R122026/0/14823340
+B12 C0 n1 i79 b-208 st1037 ok2 r69 qa209 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1580 tgt=0/0
+B10 L1 d=670mm a=233d b=17 | K1 r=6 age=5383 | k26315/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v17273 p30 | e=0/0 | P1 i79 b-208 r64 v73 | dm=0 t1 | SY-403/-403 | S1009/1009 | R122136/0/14836681
+B11 sc=6788 rc=3 nz=311 in=158 f=0 dmin=85 dmax=12723 n0=102 n9=51 | snz=82 sin=56 smin=611 t=6 | T-28/-28/1475 | SV108582 dt=10
+B13 W -40:9/828 -30:10/1067 -20:11/1024 -10:11/1008 +0:6/1020 +10:6/707 +20:0/0 +30:2/695 +40:5/702
+B12 C0 n1 i79 b-212 st1058 ok2 r69 qa210 qb8 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1580 tgt=0/0
+B10 L1 d=679mm a=228d b=24 | K1 r=6 age=6383 | k26345/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v18273 p0 | e=0/0 | P1 i79 b-215 r62 v76 | dm=0 t1 | SY-403/-403 | S1008/1008 | R122246/0/14850063
+B12 C0 n1 i79 b-215 st1079 ok2 r73 qa216 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1584 tgt=0/0
+B10 L1 d=672mm a=193d b=6 | K1 r=6 age=7383 | k26373/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v19273 p10 | e=0/0 | P1 i79 b-214 r64 v81 | dm=0 t1 | SY-403/-403 | S1004/1004 | R122357/0/14863431
+B12 C0 n1 i79 b-210 st1101 ok2 r67 qa210 qb14 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1584 tgt=0/0
+B10 L1 d=673mm a=212d b=22 | K1 r=6 age=8383 | k26402/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v20273 p10 | e=0/0 | P1 i79 b-212 r65 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R122466/0/14876759
+B12 C0 n1 i79 b-208 st1122 ok2 r76 qa209 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1586 tgt=0/0
+B10 L1 d=691mm a=226d b=29 | K1 r=6 age=9383 | k26430/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v21273 p30 | e=0/0 | P1 i79 b-210 r64 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R122576/0/14890083
+B11 sc=6813 rc=4 nz=303 in=163 f=0 dmin=84 dmax=12710 n0=89 n9=51 | snz=86 sin=66 smin=607 t=13 | T-28/-28/1475 | SV108972 dt=10
+B13 W -40:9/1145 -30:10/1081 -20:10/1014 -10:8/1025 +0:3/1170 +10:2/739 +20:3/638 +30:11/672 +40:7/633
+B12 C0 n1 i79 b-210 st1143 ok2 r65 qa210 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3264/1586 tgt=0/0
+B10 L1 d=673mm a=229d b=23 | K1 r=6 age=10383 | k26460/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v22273 p0 | e=0/0 | P1 i79 b-211 r65 v80 | dm=0 t1 | SY-403/-403 | S1005/1005 | R122686/0/14903477
+B12 C0 n1 i79 b-212 st1165 ok2 r66 qa212 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3268/1590 tgt=0/0
+B10 L1 d=699mm a=230d b=28 | K1 r=6 age=11383 | k26488/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v23273 p10 | e=0/0 | P1 i79 b-211 r65 v81 | dm=0 t1 | SY-403/-403 | S1004/1004 | R122795/0/14916800
+B12 C0 n1 i79 b-212 st1186 ok2 r68 qa212 qb15 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3268/1594 tgt=0/0
+B10 L1 d=684mm a=221d b=23 | K1 r=6 age=12383 | k26517/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v24273 p0 | e=0/0 | P1 i79 b-213 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R122905/0/14930123
+B12 C0 n1 i79 b-212 st1207 ok2 r67 qa211 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3270/1598 tgt=0/0
+B10 L1 d=702mm a=230d b=28 | K1 r=6 age=13383 | k26546/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v25273 p0 | e=0/0 | P1 i79 b-213 r64 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R123015/0/14943505
+B11 sc=6837 rc=1 nz=312 in=157 f=0 dmin=85 dmax=12703 n0=105 n9=50 | snz=84 sin=64 smin=614 t=12 | T-28/-28/1475 | SV109362 dt=10
+B13 W -40:9/1016 -30:11/1078 -20:11/996 -10:11/1020 +0:5/1021 +10:2/721 +20:3/644 +30:10/665 +40:5/625
+B12 C0 n1 i79 b-213 st1228 ok2 r68 qa214 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3272/1600 tgt=0/0
+B10 L1 d=682mm a=218d b=25 | K1 r=6 age=14383 | k26574/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v26273 p10 | e=0/0 | P1 i79 b-212 r65 v80 | dm=0 t1 | SY-403/-403 | S1006/1006 | R123124/0/14956860
+B12 C0 n1 i79 b-212 st1249 ok2 r67 qa212 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3274/1602 tgt=0/0
+B10 L1 d=701mm a=227d b=27 | K1 r=6 age=15383 | k26603/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v27273 p30 | e=0/0 | P1 i79 b-213 r64 v80 | dm=0 t1 | SY-403/-403 | S1005/1005 | R123234/0/14970180
+B12 C0 n1 i79 b-212 st1271 ok2 r64 qa212 qb27 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3274/1602 tgt=0/0
+B10 L1 d=672mm a=223d b=24 | K1 r=6 age=16383 | k26631/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v28273 p40 | e=0/0 | P1 i79 b-212 r65 v80 | dm=0 t1 | SY-403/-403 | S1005/1005 | R123344/0/14983556
+B12 C0 n1 i79 b-214 st1292 ok2 r65 qa212 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3274/1606 tgt=0/0
+B10 L1 d=674mm a=192d b=6 | K1 r=6 age=17383 | k26661/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v29273 p10 | e=0/0 | P1 i79 b-215 r64 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R123455/0/14996919
+B11 sc=6862 rc=4 nz=302 in=160 f=0 dmin=75 dmax=12708 n0=86 n9=56 | snz=79 sin=59 smin=607 t=6 | T-28/-28/1475 | SV109752 dt=10
+B13 W -40:3/1014 -30:8/1084 -20:11/1118 -10:6/1051 +0:3/1247 +10:1/734 +20:3/643 +30:11/675 +40:10/635
+B12 C0 n1 i79 b-213 st1313 ok2 r65 qa213 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3274/1606 tgt=0/0
+B10 L1 d=672mm a=266d b=21 | K1 r=6 age=18383 | k26689/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v30273 p30 | e=0/0 | P1 i79 b-212 r66 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R123564/0/15010242
+B12 C0 n1 i79 b-213 st1335 ok2 r66 qa215 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3278/1610 tgt=0/0
+B10 L1 d=691mm a=231d b=29 | K1 r=6 age=19383 | k26718/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v31273 p10 | e=0/0 | P1 i79 b-213 r64 v80 | dm=0 t1 | SY-403/-403 | S1005/1005 | R123674/0/15023577
+B12 C0 n1 i79 b-213 st1356 ok2 r65 qa213 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3278/1610 tgt=0/0
+B10 L1 d=677mm a=254d b=21 | K1 r=6 age=20383 | k26747/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v32273 p10 | e=0/0 | P1 i79 b-215 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R123784/0/15036959
+B12 C0 n1 i79 b-212 st1377 ok2 r73 qa212 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3278/1614 tgt=0/0
+B10 L1 d=696mm a=232d b=27 | K1 r=6 age=21383 | k26775/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v33273 p20 | e=0/0 | P1 i79 b-214 r64 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R123893/0/15050301
+B11 sc=6886 rc=2 nz=295 in=164 f=0 dmin=83 dmax=12715 n0=83 n9=48 | snz=82 sin=63 smin=605 t=11 | T-28/-28/1475 | SV110142 dt=10
+B13 W -40:7/1150 -30:11/1088 -20:11/1005 -10:11/1158 +0:4/1143 +10:1/738 +20:4/646 +30:8/657 +40:7/633
+B12 C0 n1 i79 b-214 st1399 ok2 r68 qa214 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3280/1614 tgt=0/0
+B10 L1 d=680mm a=224d b=24 | K1 r=6 age=22383 | k26804/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v34273 p40 | e=0/0 | P1 i79 b-215 r64 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R124003/0/15063622
+B12 C0 n1 i79 b-214 st1420 ok2 r67 qa212 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3280/1614 tgt=0/0
+B10 L1 d=705mm a=225d b=27 | K1 r=6 age=23383 | k26833/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v35273 p0 | e=0/0 | P1 i79 b-214 r65 v80 | dm=0 t1 | SY-403/-403 | S1005/1005 | R124113/0/15076993
+B12 C0 n1 i79 b-212 st1441 ok2 r68 qa212 qb17 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3280/1614 tgt=0/0
+B10 L1 d=677mm a=239d b=23 | K1 r=6 age=24383 | k26862/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v36273 p0 | e=0/0 | P1 i79 b-212 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R124222/0/15090346
+B12 C0 n1 i79 b-208 st1463 ok2 r69 qa208 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3280/1614 tgt=0/0
+B10 L1 d=705mm a=226d b=27 | K1 r=6 age=25383 | k26890/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v37273 p20 | e=0/2 | P1 i79 b-213 r64 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R124332/0/15103662
+B11 sc=6910 rc=1 nz=313 in=159 f=0 dmin=82 dmax=12700 n0=106 n9=48 | snz=84 sin=64 smin=601 t=10 | T-28/-28/1475 | SV110532 dt=10
+B13 W -40:10/825 -30:11/1056 -20:11/1016 -10:11/1008 +0:6/1024 +10:1/735 +20:4/649 +30:7/656 +40:7/628
+B12 C0 n1 i79 b-212 st1484 ok2 r67 qa211 qb15 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3282/1620 tgt=0/0
+B10 L1 d=667mm a=221d b=25 | K1 r=6 age=26383 | k26919/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v38273 p30 | e=0/0 | P1 i79 b-210 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R124442/0/15117039
+B12 C0 n1 i79 b-212 st1505 ok2 r70 qa211 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3284/1624 tgt=0/0
+B10 L1 d=672mm a=189d b=6 | K1 r=6 age=27383 | k26948/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v39273 p0 | e=0/0 | P1 i79 b-212 r65 v83 | dm=0 t1 | SY-403/-403 | S1004/1004 | R124553/0/15130407
+B12 C0 n1 i79 b-212 st1526 ok2 r65 qa212 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3286/1626 tgt=0/0
+B10 L1 d=671mm a=214d b=22 | K1 r=6 age=28383 | k26977/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v40273 p10 | e=0/0 | P1 i79 b-212 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R124662/0/15143754
+B12 C0 n1 i79 b-213 st1548 ok2 r66 qa214 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3286/1626 tgt=0/0
+B10 L1 d=695mm a=227d b=29 | K1 r=6 age=29383 | k27005/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v41273 p30 | e=0/0 | P1 i79 b-213 r64 v83 | dm=0 t1 | SY-403/-403 | S1004/1004 | R124772/0/15157074
+B11 sc=6935 rc=3 nz=296 in=156 f=0 dmin=80 dmax=12699 n0=90 n9=50 | snz=80 sin=63 smin=607 t=17 | T-28/-28/1475 | SV110922 dt=10
+B13 W -40:9/1149 -30:7/1061 -20:10/1013 -10:7/1013 +0:3/1171 +10:1/753 +20:4/640 +30:11/674 +40:8/702
+B12 C0 n1 i79 b-211 st1569 ok2 r68 qa213 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3286/1628 tgt=0/0
+B10 L1 d=683mm a=217d b=23 | K1 r=6 age=30383 | k27035/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v42273 p0 | e=0/0 | P1 i79 b-210 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R124882/0/15170441
+B12 C0 n1 i79 b-211 st1590 ok2 r66 qa212 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3286/1630 tgt=0/0
+B10 L1 d=698mm a=227d b=29 | K1 r=6 age=31383 | k27063/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v43273 p10 | e=0/0 | P1 i79 b-213 r63 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R124991/0/15183797
+B12 C0 n1 i79 b-212 st1612 ok2 r68 qa212 qb18 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3288/1632 tgt=0/0
+B10 L1 d=676mm a=250d b=24 | K1 r=6 age=32383 | k27092/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v44273 p0 | e=0/0 | P1 i79 b-213 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R125101/0/15197107
+B12 C0 n1 i79 b-216 st1633 ok2 r67 qa216 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3290/1634 tgt=0/0
+B10 L1 d=699mm a=230d b=27 | K1 r=6 age=33383 | k27121/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v45273 p0 | e=0/0 | P1 i79 b-216 r64 v80 | dm=0 t1 | SY-403/-403 | S1005/1005 | R125211/0/15210493
+B11 sc=6959 rc=3 nz=307 in=155 f=0 dmin=85 dmax=12724 n0=106 n9=46 | snz=82 sin=61 smin=605 t=11 | T-28/-28/1475 | SV111312 dt=10
+B13 W -40:9/897 -30:10/1079 -20:10/998 -10:11/1015 +0:6/1082 +10:2/751 +20:4/640 +30:8/651 +40:4/765
+B12 C0 n1 i79 b-213 st1654 ok2 r64 qa213 qb28 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3290/1634 tgt=0/0
+B10 L1 d=671mm a=236d b=20 | K1 r=6 age=34383 | k27149/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v46273 p10 | e=0/0 | P1 i79 b-213 r65 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R125320/0/15223837
+B12 C0 n1 i79 b-213 st1676 ok2 r65 qa213 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3290/1634 tgt=0/0
+B10 L1 d=700mm a=228d b=27 | K1 r=6 age=35383 | k27178/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v47273 p30 | e=0/0 | P1 i79 b-212 r64 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R125430/0/15237159
+B12 C0 n1 i79 b-212 st1697 ok2 r67 qa212 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3290/1634 tgt=0/0
+B10 L1 d=684mm a=254d b=25 | K1 r=6 age=36383 | k27207/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v48273 p0 | e=0/0 | P1 i79 b-213 r65 v80 | dm=0 t1 | SY-403/-403 | S1005/1005 | R125540/0/15250533
+B12 C0 n1 i79 b-212 st1718 ok2 r70 qa212 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3292/1640 tgt=0/0
+B10 L1 d=674mm a=192d b=6 | K1 r=6 age=37383 | k27236/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v49273 p10 | e=0/0 | P1 i79 b-210 r64 v81 | dm=0 t1 | SY-403/-403 | S1004/1004 | R125651/0/15263895
+B11 sc=6984 rc=4 nz=294 in=157 f=0 dmin=82 dmax=12707 n0=80 n9=57 | snz=78 sin=58 smin=604 t=17 | T-28/-28/1475 | SV111702 dt=10
+B13 W -40:7/1059 -30:7/1085 -20:10/1084 -10:6/1038 +0:3/1235 +10:1/604 +20:4/643 +30:11/681 +40:5/721
+B12 C0 n1 i79 b-212 st1739 ok2 r66 qa212 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3296/1646 tgt=0/0
+B10 L1 d=674mm a=215d b=22 | K1 r=6 age=38383 | k27264/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v50273 p20 | e=0/0 | P1 i79 b-213 r64 v83 | dm=0 t1 | SY-403/-403 | S1004/1004 | R125760/0/15277238
+B12 C0 n1 i79 b-212 st1761 ok2 r74 qa212 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3296/1650 tgt=0/0
+B10 L1 d=687mm a=225d b=27 | K1 r=6 age=39383 | k27293/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v51273 p20 | e=0/0 | P1 i79 b-212 r64 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R125870/0/15290559
+B12 C0 n1 i79 b-212 st1782 ok2 r67 qa212 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3298/1654 tgt=0/0
+B10 L1 d=674mm a=208d b=17 | K1 r=6 age=40383 | k27321/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v52273 p30 | e=0/0 | P1 i79 b-213 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R125980/0/15303947
+B12 C0 n1 i79 b-212 st1803 ok2 r66 qa212 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3298/1654 tgt=0/0
+B10 L1 d=699mm a=226d b=29 | K1 r=6 age=41383 | k27351/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v53273 p0 | e=0/0 | P1 i79 b-207 r65 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R126089/0/15317286
+B11 sc=7008 rc=5 nz=304 in=158 f=0 dmin=83 dmax=12720 n0=100 n9=46 | snz=84 sin=62 smin=610 t=6 | T-28/-28/1475 | SV112092 dt=10
+B13 W -40:11/1184 -30:10/1100 -20:10/1011 -10:10/1147 +0:4/1139 +10:1/748 +20:4/644 +30:6/660 +40:8/635
+B12 C0 n1 i79 b-213 st1825 ok2 r68 qa214 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3300/1656 tgt=0/0
+B10 L1 d=677mm a=242d b=24 | K1 r=6 age=42383 | k27379/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v54273 p20 | e=0/0 | P1 i79 b-210 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R126199/0/15330612
+B12 C0 n1 i79 b-212 st1846 ok2 r67 qa212 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3300/1656 tgt=0/0
+B10 L1 d=690mm a=220d b=24 | K1 r=6 age=43383 | k27407/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v55273 p30 | e=0/0 | P1 i79 b-213 r64 v81 | dm=0 t1 | SY-403/-403 | S1004/1004 | R126309/0/15343969
+B12 C0 n1 i79 b-211 st1867 ok2 r68 qa212 qb16 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3300/1656 tgt=0/0
+B10 L1 d=678mm a=212d b=23 | K1 r=6 age=44383 | k27437/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v56273 p0 | e=0/0 | P1 i79 b-213 r65 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R126418/0/15357342
+B12 C0 n1 i79 b-213 st1888 ok2 r68 qa212 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3300/1658 tgt=0/0
+B10 L1 d=694mm a=219d b=27 | K1 r=6 age=45383 | k27465/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v57273 p10 | e=0/0 | P1 i79 b-212 r64 v80 | dm=0 t1 | SY-403/-403 | S1006/1006 | R126528/0/15370664
+B11 sc=7032 rc=1 nz=310 in=162 f=0 dmin=84 dmax=12722 n0=102 n9=46 | snz=86 sin=64 smin=600 t=10 | T-28/-28/1475 | SV112482 dt=10
+B13 W -40:10/821 -30:11/1053 -20:11/1021 -10:11/1008 +0:5/1016 +10:3/708 +20:3/644 +30:8/654 +40:5/615
+B12 C0 n1 i79 b-211 st1909 ok2 r64 qa211 qb25 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3302/1660 tgt=0/0
+B10 L1 d=677mm a=251d b=25 | K1 r=6 age=46383 | k27494/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v58273 p30 | e=0/0 | P1 i79 b-210 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R126638/0/15384045
+B12 C0 n1 i79 b-210 st1931 ok2 r66 qa209 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3302/1660 tgt=0/0
+B10 L1 d=701mm a=251d b=19 | K1 r=6 age=47383 | k27522/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v59273 p40 | e=0/0 | P1 i79 b-216 r64 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R126749/0/15397371
+B12 C0 n1 i79 b-213 st1952 ok2 r64 qa214 qb24 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3302/1662 tgt=0/0
+B10 L1 d=672mm a=192d b=22 | K1 r=6 age=48383 | k27552/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v60273 p10 | e=0/0 | P1 i79 b-213 r65 v78 | dm=0 t1 | SY-403/-403 | S1007/1007 | R126859/0/15410759
+B12 C0 n1 i79 b-213 st1973 ok2 r65 qa210 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3304/1664 tgt=0/0
+B10 L1 d=693mm a=228d b=28 | K1 r=6 age=49383 | k27580/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v61273 p20 | e=0/0 | P1 i79 b-212 r63 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R126968/0/15424089
+B11 sc=7057 rc=5 nz=294 in=148 f=0 dmin=82 dmax=12720 n0=94 n9=52 | snz=84 sin=64 smin=608 t=17 | T-28/-28/1475 | SV112872 dt=10
+B13 W -40:9/1155 -30:9/1052 -20:10/1019 -10:7/1020 +0:2/1178 +10:0/0 +20:4/641 +30:11/679 +40:8/703
+B12 C0 n1 i79 b-215 st1995 ok2 r65 qa214 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3304/1664 tgt=0/0
+B10 L1 d=683mm a=218d b=23 | K1 r=6 age=50383 | k27609/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v62273 p0 | e=0/0 | P1 i79 b-214 r65 v78 | dm=0 t1 | SY-403/-403 | S1007/1007 | R127078/0/15437417
+B12 C0 n1 i79 b-215 st2016 ok2 r72 qa214 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3304/1666 tgt=0/0
+B10 L1 d=696mm a=228d b=28 | K1 r=6 age=51383 | k27638/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v63273 p10 | e=0/0 | P1 i79 b-214 r65 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R127188/0/15450769
+B12 C0 n1 i79 b-214 st2037 ok2 r67 qa214 qb18 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3308/1670 tgt=0/0
+B10 L1 d=673mm a=210d b=21 | K1 r=6 age=52383 | k27666/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v64273 p20 | e=0/0 | P1 i79 b-212 r64 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R127297/0/15464150
+B12 C0 n1 i79 b-213 st2059 ok2 r67 qa214 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3308/1672 tgt=0/0
+B10 L1 d=702mm a=225d b=27 | K1 r=6 age=53383 | k27695/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v65273 p30 | e=0/1 | P1 i79 b-213 r66 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R127407/0/15477472
+B11 sc=7081 rc=4 nz=297 in=150 f=0 dmin=83 dmax=12704 n0=100 n9=47 | snz=82 sin=56 smin=604 t=9 | T-28/-28/1475 | SV113262 dt=10
+B13 W -40:9/1040 -30:9/1079 -20:10/1000 -10:11/1016 +0:5/1023 +10:0/0 +20:5/644 +30:5/655 +40:4/708
+B12 C0 n1 i79 b-213 st2080 ok2 r67 qa213 qb18 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3308/1676 tgt=0/0
+B10 L1 d=685mm a=235d b=24 | K1 r=6 age=54383 | k27723/0 T1 ta=50 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v66273 p50 | e=0/0 | P1 i79 b-212 r67 v83 | dm=0 t1 | SY-403/-403 | S1003/1003 | R127517/0/15490803
+B12 C0 n1 i79 b-212 st2101 ok2 r79 qa212 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3308/1676 tgt=0/0
+B10 L1 d=756mm a=283d b=8 | K1 r=6 age=55383 | k27753/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v67273 p0 | e=0/0 | P1 i79 b-210 r70 v83 | dm=0 t1 | SY-386/-386 | S1004/1004 | R127627/0/15504179
+B12 C0 n1 i79 b-217 st2122 ok2 r67 qa221 qb15 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3310/1678 tgt=0/0
+B10 L1 d=695mm a=246d b=21 | K1 r=6 age=56383 | k27781/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v68273 p10 | e=0/0 | P1 i79 b-209 r66 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R127738/0/15517541
+B12 C0 n1 i79 b-217 st2144 ok2 r76 qa218 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3310/1682 tgt=0/0
+B10 L1 d=693mm a=240d b=21 | K1 r=6 age=57383 | k27810/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v69273 p20 | e=0/0 | P1 i79 b-213 r65 v77 | dm=0 t1 | SY-403/-403 | S1007/1007 | R127847/0/15530903
+B11 sc=7106 rc=3 nz=290 in=157 f=0 dmin=80 dmax=12716 n0=84 n9=49 | snz=80 sin=59 smin=627 t=20 | T-28/-28/1475 | SV113652 dt=10
+B13 W -40:7/1071 -30:6/1091 -20:10/1072 -10:6/1036 +0:3/1220 +10:1/710 +20:3/644 +30:11/681 +40:8/779
+B12 C0 n1 i79 b-217 st2165 ok2 r64 qa217 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3310/1682 tgt=0/0
+B10 L1 d=689mm a=219d b=23 | K1 r=6 age=58383 | k27838/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v70273 p40 | e=0/0 | P1 i79 b-219 r65 v78 | dm=0 t1 | SY-403/-403 | S1006/1006 | R127957/0/15544224
+B12 C0 n1 i79 b-208 st2187 ok2 r67 qa209 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3310/1682 tgt=0/0
+B10 L1 d=697mm a=214d b=26 | K1 r=6 age=353 | k27868/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v71273 p10 | e=0/0 | P1 i79 b-203 r66 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R128067/0/15557563
+B12 C0 n1 i79 b-209 st2208 ok2 r63 qa208 qb27 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3310/1682 tgt=0/0
+B10 L1 d=677mm a=218d b=22 | K1 r=6 age=1353 | k27896/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v72273 p20 | e=0/0 | P1 i79 b-213 r66 v82 | dm=0 t1 | SY-386/-386 | S1004/1004 | R128177/0/15570945
+B12 C0 n1 i79 b-212 st2230 ok2 r68 qa211 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3312/1684 tgt=0/0
+B10 L1 d=708mm a=223d b=29 | K1 r=6 age=2353 | k27926/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v73273 p0 | e=0/0 | P1 i79 b-209 r65 v83 | dm=0 t1 | SY-386/-386 | S1004/1004 | R128286/0/15584280
+B11 sc=7130 rc=3 nz=300 in=150 f=0 dmin=83 dmax=12704 n0=104 n9=46 | snz=83 sin=52 smin=607 t=8 | T-28/-28/1475 | SV114042 dt=10
+B13 W -40:6/1144 -30:11/1097 -20:11/1005 -10:10/1141 +0:3/1146 +10:1/625 +20:6/635 +30:3/635 +40:2/617
+B12 C0 n1 i79 b-208 st2251 ok2 r65 qa207 qb26 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3312/1684 tgt=0/0
+B10 L1 d=678mm a=236d b=24 | K1 r=6 age=3353 | k27954/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v74273 p10 | e=0/0 | P1 i79 b-213 r66 v82 | dm=0 t1 | SY-386/-386 | S1004/1004 | R128396/0/15597606
+B12 C0 n1 i79 b-212 st2272 ok2 r69 qa212 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3312/1686 tgt=0/0
+B10 L1 d=711mm a=230d b=26 | K1 r=6 age=4353 | k27982/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v75273 p20 | e=0/0 | P1 i79 b-218 r64 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R128506/0/15610955
+B12 C0 n1 i79 b-215 st2294 ok2 r76 qa213 qb5 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3312/1686 tgt=0/0
+B10 L1 d=802mm a=93d b=11 | K1 r=6 age=5353 | k28011/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v76273 p40 | e=0/0 | P1 i79 b-220 r63 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R128616/0/15624337
+B12 C0 n1 i79 b-207 st2315 ok2 r65 qa208 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3314/1690 tgt=0/0
+B10 L1 d=696mm a=214d b=25 | K1 r=6 age=6353 | k28040/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v77273 p10 | e=0/0 | P1 i79 b-208 r62 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R128725/0/15637680
+B11 sc=7154 rc=1 nz=314 in=167 f=0 dmin=84 dmax=12709 n0=97 n9=50 | snz=88 sin=61 smin=668 t=10 | T-28/-28/1475 | SV114432 dt=10
+B13 W -40:11/809 -30:11/1048 -20:11/1031 -10:11/1010 +0:7/1014 +10:3/718 +20:0/0 +30:7/682 +40:5/730
+B12 C0 n1 i79 b-209 st2336 ok2 r70 qa210 qb13 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3314/1690 tgt=0/0
+B10 L1 d=695mm a=229d b=22 | K1 r=6 age=7353 | k28069/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v78273 p20 | e=0/0 | P1 i79 b-208 r68 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R128836/0/15651031
+B12 C0 n1 i79 b-210 st2358 ok2 r72 qa212 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3316/1698 tgt=0/0
+B10 L1 d=700mm a=261d b=10 | K1 r=6 age=8353 | k28097/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v79273 p40 | e=0/0 | P1 i79 b-213 r63 v82 | dm=0 t1 | SY-386/-386 | S1004/1004 | R128946/0/15664349
+B12 C0 n1 i79 b-211 st2379 ok2 r70 qa214 qb10 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3320/1702 tgt=0/0
+B10 L1 d=680mm a=229d b=22 | K1 r=6 age=9353 | k28127/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v80273 p0 | e=0/0 | P1 i79 b-212 r63 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R129056/0/15677733
+B12 C0 n1 i79 b-211 st2400 ok2 r73 qa211 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3320/1702 tgt=0/0
+B10 L1 d=669mm a=188d b=7 | K1 r=6 age=10353 | k28155/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v81273 p20 | e=0/0 | P1 i79 b-211 r63 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R129165/0/15691083
+B11 sc=7179 rc=3 nz=301 in=152 f=0 dmin=78 dmax=12718 n0=95 n9=54 | snz=83 sin=56 smin=681 t=10 | T-28/-28/1475 | SV114822 dt=10
+B13 W -40:10/1157 -30:10/1076 -20:9/1002 -10:9/1035 +0:3/1177 +10:2/740 +20:0/0 +30:7/688 +40:4/747
+B12 C0 n1 i79 b-214 st2422 ok2 r70 qa212 qb12 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3320/1702 tgt=0/0
+B10 L1 d=671mm a=222d b=22 | K1 r=6 age=11353 | k28184/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v82273 p20 | e=0/0 | P1 i79 b-213 r62 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R129275/0/15704408
+B12 C0 n1 i79 b-214 st2443 ok2 r70 qa213 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3320/1702 tgt=0/0
+B10 L1 d=667mm a=198d b=10 | K1 r=6 age=12353 | k28212/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v83273 p40 | e=0/0 | P1 i79 b-213 r63 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R129385/0/15717749
+B12 C0 n1 i79 b-212 st2464 ok2 r70 qa211 qb10 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3320/1702 tgt=0/0
+B10 L1 d=667mm a=167d b=20 | K1 r=6 age=13353 | k28242/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v84273 p10 | e=0/0 | P1 i79 b-212 r64 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R129495/0/15731131
+B12 C0 n1 i79 b-210 st2486 ok2 r71 qa210 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3320/1704 tgt=0/0
+B10 L1 d=674mm a=203d b=13 | K1 r=6 age=14353 | k28270/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v85273 p20 | e=0/0 | P1 i79 b-206 r62 v80 | dm=0 t1 | SY-403/-403 | S1006/1006 | R129604/0/15744461
+B11 sc=7203 rc=3 nz=303 in=152 f=0 dmin=83 dmax=12719 n0=104 n9=47 | snz=80 sin=56 smin=676 t=9 | T-28/-28/1475 | SV115212 dt=10
+B13 W -40:9/894 -30:10/1073 -20:10/1006 -10:11/1013 +0:6/1103 +10:3/722 +20:0/0 +30:6/692 +40:4/742
+B12 C0 n1 i79 b-211 st2507 ok2 r70 qa209 qb11 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3320/1706 tgt=0/0
+B10 L1 d=665mm a=234d b=20 | K1 r=6 age=15353 | k28299/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v86273 p0 | e=0/0 | P1 i79 b-208 r64 v79 | dm=0 t1 | SY-386/-386 | S1006/1006 | R129714/0/15757795
+B12 C0 n1 i79 b-211 st2528 ok2 r71 qa209 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3320/1706 tgt=0/0
+B10 L1 d=687mm a=226d b=25 | K1 r=6 age=16353 | k28328/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v87273 p10 | e=0/1 | P1 i79 b-213 r62 v79 | dm=0 t1 | SY-386/-386 | S1006/1006 | R129823/0/15771176
+B12 C0 n1 i79 b-210 st2549 ok2 r70 qa210 qb11 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3322/1710 tgt=0/0
+B10 L1 d=697mm a=229d b=20 | K1 r=6 age=17353 | k28356/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v88273 p20 | e=0/0 | P1 i79 b-208 r63 v78 | dm=0 t1 | SY-386/-386 | S1007/1007 | R129934/0/15784529
+B12 C0 n1 i79 b-209 st2571 ok2 r67 qa212 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3322/1714 tgt=0/0
+B10 L1 d=697mm a=258d b=10 | K1 r=6 age=18353 | k28385/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v89273 p40 | e=0/0 | P1 i79 b-210 r62 v79 | dm=0 t1 | SY-386/-386 | S1006/1006 | R130044/0/15797848
+B11 sc=7228 rc=5 nz=287 in=151 f=0 dmin=82 dmax=12722 n0=81 n9=55 | snz=83 sin=53 smin=614 t=10 | T-28/-28/1475 | SV115602 dt=10
+B13 W -40:8/1151 -30:10/1090 -20:9/1034 -10:5/1023 +0:2/1224 +10:2/750 +20:0/0 +30:7/694 +40:4/739
+B12 C0 n1 i79 b-208 st2592 ok2 r70 qa209 qb11 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3322/1714 tgt=0/0
+B10 L1 d=679mm a=226d b=20 | K1 r=6 age=19353 | k28414/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v90273 p10 | e=0/0 | P1 i79 b-213 r66 v79 | dm=0 t1 | SY-386/-386 | S1006/1006 | R130154/0/15811197
+B12 C0 n1 i79 b-213 st2613 ok2 r68 qa213 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3322/1714 tgt=0/0
+B10 L1 d=707mm a=262d b=10 | K1 r=6 age=20353 | k28443/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v91273 p20 | e=0/0 | P1 i79 b-212 r65 v79 | dm=0 t1 | SY-403/-403 | S1006/1006 | R130263/0/15824580
+B12 C0 n1 i79 b-213 st2635 ok2 r70 qa213 qb12 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3322/1714 tgt=0/0
+B10 L1 d=692mm a=262d b=21 | K1 r=6 age=21353 | k28471/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v92273 p40 | e=0/0 | P1 i79 b-213 r67 v82 | dm=0 t1 | SY-403/-403 | S1004/1004 | R130373/0/15837889
+B12 C0 n1 i79 b-213 st2656 ok2 r70 qa213 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3322/1714 tgt=0/0
+B10 L1 d=679mm a=204d b=11 | K1 r=6 age=22353 | k28501/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v93273 p0 | e=0/0 | P1 i79 b-206 r61 v81 | dm=0 t1 | SY-403/-403 | S1005/1005 | R130483/0/15851249
+B11 sc=7252 rc=2 nz=294 in=146 f=0 dmin=82 dmax=12709 n0=96 n9=52 | snz=81 sin=54 smin=626 t=10 | T-28/-28/1475 | SV115992 dt=10
+B13 W -40:8/1191 -30:11/1078 -20:11/1007 -10:8/1048 +0:3/1241 +10:3/733 +20:0/0 +30:7/684 +40:4/743
+B12 C0 n1 i79 b-204 st2677 ok2 r70 qa204 qb6 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3324/1714 tgt=0/0
+B10 L1 d=667mm a=214d b=23 | K1 r=6 age=23353 | k28529/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v94273 p20 | e=0/0 | P1 i79 b-208 r61 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R130592/0/15864614
+B12 C0 n1 i79 b-203 st2699 ok2 r69 qa204 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3324/1714 tgt=0/0
+B10 L1 d=669mm a=176d b=9 | K1 r=6 age=24353 | k28558/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v95273 p0 | e=0/0 | P1 i79 b-201 r64 v87 | dm=0 t1 | SY-386/-386 | S1001/1001 | R130702/0/15877940
+B12 C0 n1 i79 b-202 st2720 ok2 r68 qa202 qb12 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3324/1714 tgt=0/0
+B10 L1 d=682mm a=215d b=12 | K1 r=6 age=25353 | k28587/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v96273 p0 | e=0/0 | P1 i79 b-202 r64 v86 | dm=0 t1 | SY-386/-386 | S1002/1002 | R130812/0/15891271
+B12 C0 n1 i79 b-205 st2741 ok2 r69 qa202 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3324/1716 tgt=0/0
+B10 L1 d=670mm a=181d b=10 | K1 r=6 age=26353 | k28616/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v97273 p0 | e=0/0 | P1 i79 b-203 r62 v85 | dm=0 t1 | SY-386/-386 | S1002/1002 | R130922/0/15904659
+B11 sc=7276 rc=1 nz=306 in=161 f=0 dmin=82 dmax=12711 n0=96 n9=49 | snz=87 sin=62 smin=622 t=14 | T-28/-28/1475 | SV116382 dt=10
+B13 W -40:11/807 -30:11/1039 -20:11/1037 -10:11/1006 +0:5/1003 +10:1/743 +20:1/622 +30:11/655 +40:6/740
+B12 C0 n1 i79 b-206 st2763 ok2 r67 qa207 qb11 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3324/1716 tgt=0/0
+B10 L1 d=671mm a=200d b=20 | K1 r=6 age=27353 | k28644/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v98273 p10 | e=0/0 | P1 i79 b-207 r64 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R131033/0/15918027
+B12 C0 n1 i79 b-207 st2784 ok2 r71 qa207 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3326/1716 tgt=0/0
+B10 L1 d=687mm a=264d b=10 | K1 r=6 age=28353 | k28673/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v99273 p0 | e=0/0 | P1 i79 b-207 r62 v83 | dm=0 t1 | SY-386/-386 | S1003/1003 | R131142/0/15931350
+B12 C0 n1 i79 b-207 st2805 ok2 r69 qa207 qb10 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3326/1716 tgt=0/0
+B10 L1 d=674mm a=236d b=23 | K1 r=6 age=29353 | k28702/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v100273 p0 | e=0/0 | P1 i79 b-207 r63 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R131252/0/15944679
+B12 C0 n1 i79 b-207 st2826 ok2 r68 qa207 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3328/1718 tgt=0/0
+B10 L1 d=695mm a=245d b=12 | K1 r=6 age=30353 | k28730/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v101273 p20 | e=0/0 | P1 i79 b-207 r63 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R131362/0/15958067
+B11 sc=7301 rc=3 nz=297 in=143 f=0 dmin=86 dmax=12709 n0=103 n9=51 | snz=81 sin=54 smin=612 t=12 | T-28/-28/1475 | SV116772 dt=10
+B13 W -40:8/1154 -30:10/1083 -20:9/1021 -10:9/1021 +0:3/1172 +10:0/0 +20:0/0 +30:10/679 +40:3/761
+B12 C0 n1 i79 b-207 st2848 ok2 r70 qa207 qb11 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3332/1722 tgt=0/0
+B10 L1 d=670mm a=197d b=21 | K1 r=6 age=31353 | k28759/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v102273 p30 | e=0/0 | P1 i79 b-207 r66 v85 | dm=0 t1 | SY-386/-386 | S1002/1002 | R131471/0/15971395
+B12 C0 n1 i79 b-207 st2869 ok2 r70 qa207 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3332/1724 tgt=0/0
+B10 L1 d=676mm a=182d b=10 | K1 r=6 age=32353 | k28788/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v103273 p10 | e=0/1 | P1 i79 b-207 r63 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R131581/0/15984723
+B12 C0 n1 i79 b-207 st2890 ok2 r69 qa207 qb13 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3332/1726 tgt=0/0
+B10 L1 d=667mm a=191d b=21 | K1 r=6 age=33353 | k28816/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v104273 p30 | e=0/0 | P1 i79 b-207 r67 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R131691/0/15998089
+B12 C0 n1 i79 b-207 st2909 ok2 r71 qa207 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3334/1730 tgt=0/0
+B10 L1 d=699mm a=212d b=28 | K1 r=6 age=34353 | k28843/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v105273 p0 | e=0/0 | P1 i79 b-205 r63 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R131800/0/16011468
+B11 sc=7325 rc=3 nz=310 in=153 f=0 dmin=80 dmax=12690 n0=101 n9=56 | snz=85 sin=58 smin=634 t=12 | T-28/-28/1475 | SV117162 dt=10
+B13 W -40:10/890 -30:10/1075 -20:11/1006 -10:11/1006 +0:6/1021 +10:0/0 +20:0/0 +30:10/684 +40:4/765
+B12 C0 n1 i79 b-205 st2930 ok2 r63 qa205 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3336/1732 tgt=0/0
+B10 L1 d=672mm a=153d b=24 | K1 r=6 age=35353 | k28872/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v106273 p20 | e=0/0 | P1 i79 b-201 r66 v86 | dm=0 t1 | SY-386/-386 | S1002/1002 | R131910/0/16024772
+B12 C0 n1 i79 b-203 st2952 ok2 r67 qa203 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3336/1732 tgt=0/0
+B10 L1 d=701mm a=205d b=27 | K1 r=6 age=36353 | k28900/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v107273 p40 | e=0/0 | P1 i79 b-204 r64 v86 | dm=0 t1 | SY-386/-386 | S1002/1002 | R132020/0/16038161
+B12 C0 n1 i79 b-206 st2973 ok2 r63 qa206 qb18 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3336/1732 tgt=0/0
+B10 L1 d=694mm a=213d b=21 | K1 r=6 age=37353 | k28930/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v108273 p10 | e=0/0 | P1 i79 b-208 r68 v84 | dm=0 t1 | SY-386/-386 | S1003/1003 | R132131/0/16051497
+B12 C0 n1 i79 b-205 st2994 ok2 r73 qa207 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3336/1732 tgt=0/0
+B10 L1 d=699mm a=238d b=13 | K1 r=6 age=38353 | k28958/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v109273 p20 | e=0/0 | P1 i79 b-202 r63 v83 | dm=0 t1 | SY-386/-386 | S1003/1003 | R132240/0/16064858
+B11 sc=7350 rc=4 nz=291 in=153 f=0 dmin=84 dmax=12717 n0=88 n9=50 | snz=76 sin=52 smin=604 t=14 | T-28/-28/1475 | SV117552 dt=10
+B13 W -40:6/1155 -30:8/1081 -20:9/1035 -10:5/1024 +0:3/1219 +10:0/0 +20:2/620 +30:11/694 +40:3/767
+B12 C0 n1 i79 b-206 st3016 ok2 r69 qa206 qb13 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3336/1732 tgt=0/0
+B10 L1 d=708mm a=202d b=21 | K1 r=6 age=39353 | k28987/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v110273 p10 | e=0/0 | P1 i79 b-196 r65 v85 | dm=0 t1 | SY-386/-386 | S1002/1002 | R132350/0/16078178
+B12 C0 n1 i79 b-187 st3037 ok2 r93 qa187 qb13 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3338/1734 tgt=0/0
+B10 L1 d=812mm a=310d b=7 | K1 r=6 age=40353 | k29016/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v111273 p10 | e=0/0 | P1 i79 b-190 r77 v79 | dm=0 t1 | SY-353/-353 | S1006/1006 | R132460/0/16091519
+B12 C0 n1 i79 b-189 st3058 ok2 r84 qa189 qb25 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3338/1734 tgt=0/0
+B10 L1 d=862mm a=178d b=18 | K1 r=6 age=41353 | k29045/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v112273 p0 | e=0/0 | P1 i79 b-189 r82 v84 | dm=0 t1 | SY-353/-353 | S1003/1003 | R132570/0/16104901
+B12 C0 n1 i79 b-191 st3080 ok2 r100 qa192 qb17 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3338/1738 tgt=0/0
+B10 L1 d=902mm a=296d b=6 | K1 r=6 age=42353 | k29073/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v113273 p20 | e=0/0 | P1 i79 b-182 r83 v82 | dm=0 t1 | SY-353/-353 | S1004/1004 | R132679/0/16118242
+B11 sc=7374 rc=2 nz=309 in=164 f=0 dmin=85 dmax=12712 n0=89 n9=56 | snz=83 sin=74 smin=751 t=31 | T-28/-28/1475 | SV117942 dt=10
+B13 W -40:8/1202 -30:10/1092 -20:11/999 -10:10/1019 +0:5/1128 +10:8/766 +20:11/787 +30:11/824 +40:4/832
+B12 C0 n1 i79 b-193 st3101 ok2 r79 qa186 qb26 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3338/1738 tgt=0/0
+B10 L1 d=750mm a=210d b=6 | K1 r=6 age=43353 | k29101/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v114273 p30 | e=0/0 | P1 i79 b-178 r89 v80 | dm=0 t1 | SY-350/-350 | S1005/1005 | R132789/0/16131557
+B12 C0 n1 i79 b-192 st3122 ok2 r92 qa189 qb19 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3338/1738 tgt=0/0
+B10 L1 d=838mm a=189d b=27 | K1 r=6 age=44353 | k29130/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v115273 p40 | e=0/0 | P1 i79 b-202 r73 v87 | dm=0 t1 | SY-367/-367 | S1001/1001 | R132899/0/16144947
+B12 C0 n1 i79 b-205 st3143 ok2 r67 qa205 qb26 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3340/1738 tgt=0/0
+B10 L1 d=707mm a=226d b=21 | K1 r=6 age=45353 | k29159/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v116273 p10 | e=0/0 | P1 i79 b-214 r68 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R133008/0/16158291
+B12 C0 n1 i79 b-208 st3164 ok2 r79 qa209 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3340/1740 tgt=0/0
+B10 L1 d=731mm a=212d b=21 | K1 r=6 age=46353 | k29188/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v117273 p20 | e=0/0 | P1 i79 b-206 r66 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R133118/0/16171675
+B11 sc=7398 rc=2 nz=311 in=172 f=0 dmin=86 dmax=12703 n0=93 n9=46 | snz=88 sin=72 smin=619 t=19 | T-28/-28/1475 | SV118332 dt=10
+B13 W -40:10/807 -30:10/1045 -20:11/1035 -10:11/1002 +0:8/1090 +10:2/755 +20:6/652 +30:11/657 +40:8/738
+B12 C0 n1 i79 b-208 st3186 ok2 r66 qa208 qb27 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3340/1740 tgt=0/0
+B10 L1 d=711mm a=198d b=22 | K1 r=6 age=47353 | k29216/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v118273 p30 | e=0/0 | P1 i79 b-209 r68 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R133229/0/16184971
+B12 C0 n1 i79 b-208 st3207 ok2 r69 qa208 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3340/1740 tgt=0/0
+B10 L1 d=721mm a=216d b=27 | K1 r=6 age=48353 | k29246/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v119273 p0 | e=0/0 | P1 i79 b-208 r69 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R133339/0/16198331
+B12 C0 n1 i79 b-207 st3228 ok2 r68 qa207 qb28 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3344/1744 tgt=0/0
+B10 L1 d=710mm a=223d b=21 | K1 r=6 age=49353 | k29274/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v120273 p20 | e=0/0 | P1 i79 b-198 r70 v82 | dm=0 t1 | SY-386/-386 | S1004/1004 | R133448/0/16211704
+B12 C0 n1 i79 b-206 st3250 ok2 r71 qa202 qb20 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3346/1748 tgt=0/0
+B10 L1 d=735mm a=218d b=28 | K1 r=6 age=50353 | k29303/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v121273 p0 | e=0/2 | P1 i79 b-206 r67 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R133558/0/16225013
+B11 sc=7423 rc=2 nz=304 in=172 f=0 dmin=82 dmax=12703 n0=86 n9=46 | snz=84 sin=68 smin=610 t=21 | T-28/-28/1475 | SV118722 dt=10
+B13 W -40:9/1157 -30:11/1081 -20:11/1014 -10:7/1026 +0:3/1142 +10:2/639 +20:9/654 +30:11/673 +40:5/732
+B12 C0 n1 i79 b-207 st3271 ok2 r67 qa206 qb28 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3346/1750 tgt=0/0
+B10 L1 d=707mm a=224d b=21 | K1 r=6 age=51353 | k29332/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v122273 p10 | e=0/0 | P1 i79 b-207 r69 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R133668/0/16238383
+B12 C0 n1 i79 b-207 st3292 ok2 r72 qa207 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3346/1750 tgt=0/0
+B10 L1 d=734mm a=219d b=27 | K1 r=6 age=52353 | k29360/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v123273 p20 | e=0/0 | P1 i79 b-207 r67 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R133777/0/16251740
+B12 C0 n1 i79 b-207 st3314 ok2 r67 qa207 qb24 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3346/1750 tgt=0/0
+B10 L1 d=704mm a=206d b=22 | K1 r=6 age=53353 | k29389/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v124273 p30 | e=0/0 | P1 i79 b-207 r67 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R133887/0/16265058
+B12 C0 n1 i79 b-207 st3335 ok2 r80 qa207 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3346/1752 tgt=0/0
+B10 L1 d=741mm a=218d b=26 | K1 r=6 age=54353 | k29418/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v125273 p0 | e=0/0 | P1 i79 b-207 r68 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R133997/0/16278411
+B11 sc=7447 rc=4 nz=307 in=165 f=0 dmin=86 dmax=12719 n0=93 n9=49 | snz=83 sin=69 smin=603 t=20 | T-28/-28/1475 | SV119112 dt=10
+B13 W -40:10/890 -30:9/1071 -20:10/1010 -10:11/1011 +0:5/1021 +10:1/621 +20:7/649 +30:11/664 +40:8/760
+B12 C0 n1 i79 b-209 st3356 ok2 r66 qa208 qb24 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3346/1752 tgt=0/0
+B10 L1 d=698mm a=229d b=22 | K1 r=6 age=55353 | k29447/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v126273 p20 | e=0/0 | P1 i79 b-209 r68 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R134107/0/16291793
+B12 C0 n1 i79 b-208 st3378 ok2 r80 qa209 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3346/1754 tgt=0/0
+B10 L1 d=724mm a=224d b=29 | K1 r=6 age=56353 | k29475/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v127273 p30 | e=0/0 | P1 i79 b-206 r68 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R134218/0/16305155
+B12 C0 n1 i79 b-208 st3399 ok2 r65 qa207 qb23 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3348/1756 tgt=0/0
+B10 L1 d=714mm a=199d b=21 | K1 r=6 age=57353 | k29504/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v128273 p30 | e=0/0 | P1 i79 b-207 r69 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R134327/0/16318471
+B12 C0 n1 i79 b-207 st3420 ok2 r78 qa207 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3348/1756 tgt=0/0
+B10 L1 d=728mm a=218d b=29 | K1 r=6 age=58353 | k29533/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v129273 p0 | e=0/0 | P1 i79 b-207 r68 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R134437/0/16331807
+B11 sc=7472 rc=4 nz=298 in=172 f=0 dmin=80 dmax=12704 n0=77 n9=49 | snz=81 sin=71 smin=601 t=22 | T-28/-28/1475 | SV119502 dt=10
+B13 W -40:7/1147 -30:10/1080 -20:10/1043 -10:7/1021 +0:2/1218 +10:3/618 +20:10/652 +30:11/688 +40:7/740
+B12 C0 n1 i79 b-207 st3441 ok2 r66 qa207 qb28 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3348/1756 tgt=0/0
+B10 L1 d=709mm a=222d b=21 | K1 r=6 age=59353 | k29562/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v130273 p10 | e=0/0 | P1 i79 b-207 r69 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R134547/0/16345195
+B12 C0 n1 i79 b-207 st3463 ok2 r70 qa207 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3348/1756 tgt=0/0
+B10 L1 d=736mm a=221d b=28 | K1 r=6 age=60353 | k29590/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v131273 p30 | e=0/0 | P1 i79 b-207 r67 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R134656/0/16358517
+B12 C0 n1 i79 b-207 st3484 ok2 r67 qa207 qb27 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3348/1758 tgt=0/0
+B10 L1 d=708mm a=226d b=21 | K1 r=6 age=61353 | k29620/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v132273 p0 | e=0/0 | P1 i79 b-207 r68 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R134766/0/16371843
+B12 C0 n1 i79 b-207 st3505 ok2 r73 qa207 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3350/1760 tgt=0/0
+B10 L1 d=738mm a=217d b=27 | K1 r=6 age=62353 | k29648/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v133273 p10 | e=0/0 | P1 i79 b-207 r66 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R134876/0/16385211
+B11 sc=7496 rc=3 nz=303 in=165 f=0 dmin=85 dmax=12695 n0=88 n9=50 | snz=87 sin=72 smin=607 t=21 | T-28/-28/1475 | SV119892 dt=10
+B13 W -40:10/1149 -30:10/1092 -20:11/996 -10:11/1010 +0:5/1114 +10:1/607 +20:8/649 +30:11/666 +40:9/747
+B12 C0 n1 i79 b-209 st3526 ok2 r67 qa209 qb24 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3350/1760 tgt=0/0
+B10 L1 d=705mm a=205d b=22 | K1 r=6 age=63353 | k29676/0 T1 ta=30 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v134273 p30 | e=0/0 | P1 i79 b-207 r69 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R134985/0/16398580
+B12 C0 n1 i79 b-209 st3548 ok2 r80 qa207 qb22 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3352/1760 tgt=0/0
+B10 L1 d=744mm a=217d b=27 | K1 r=6 age=64353 | k29706/0 T1 ta=0 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v135273 p0 | e=0/0 | P1 i79 b-207 r68 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R135095/0/16411900
+B12 C0 n1 i79 b-207 st3569 ok2 r67 qa207 qb27 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3354/1760 tgt=0/0
+B10 L1 d=699mm a=231d b=22 | K1 r=6 age=65353 | k29734/0 T1 ta=10 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v136273 p10 | e=0/0 | P1 i79 b-207 r68 v80 | dm=0 t1 | SY-386/-386 | S1005/1005 | R135205/0/16425251
+B12 C0 n1 i79 b-209 st3590 ok2 r68 qa210 qb21 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3354/1760 tgt=0/0
+B10 L1 d=720mm a=220d b=29 | K1 r=6 age=66353 | k29763/0 T1 ta=20 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v137273 p20 | e=0/0 | P1 i79 b-208 r68 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R135316/0/16438619
+B11 sc=7520 rc=3 nz=311 in=175 f=0 dmin=86 dmax=12721 n0=90 n9=46 | snz=84 sin=70 smin=609 t=20 | T-28/-28/1475 | SV120282 dt=10
+B13 W -40:11/783 -30:11/1001 -20:9/1028 -10:11/1015 +0:7/1015 +10:1/609 +20:7/649 +30:11/661 +40:8/748
+B12 C0 n1 i79 b-208 st3612 ok2 r66 qa208 qb29 | C1 n0 i0 b0 st0 ok0 r0 qa0 qb0
+B14 E=-3354/1760 tgt=0/0
+B10 L1 d=704mm a=190d b=22 | K1 r=6 age=67353 | k29791/0 T1 ta=40 | sp=0 fire=0 es=0 md=0 ar=0 cf=0 rp=0 fr=0 | c130 v138273 p40 | e=0/0 | P1 i79 b-207 r71 v81 | dm=0 t1 | SY-386/-386 | S1005/1005 | R135425/0/16451983
